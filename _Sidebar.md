@@ -1,0 +1,2 @@
+- [Latest release](/PPC-Trucking/V1/releases/latest)
+- [Original post on SA:MP forums](http://forum.sa-mp.com/showthread.php?t=196493)

@@ -1,0 +1,1 @@
+**If you have any questions or if you ran into problems, feel free to [open an issue](https://github.com/PPC-Trucking/V1/issues) and to ask your question here. You can also [post](http://forum.sa-mp.com/showthread.php?t=196493) in the SA:MP forum.**

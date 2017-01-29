@@ -213,7 +213,7 @@ Create an object
 Create a pickup
 #### /resetplayer \<OtherPlayer\> \<Money (0/1)\> \<Score (0/1)\> \<Stats (0/1)\> \<Reason\>
 Reset a player's money, score, stats
-#### /restart
+#### /restart \<RestartTime (minutes)\>
 Restarts the server in 2 minutes
 #### /saveloc \<ID\> \<LocationName\>
 Saves your location to a file

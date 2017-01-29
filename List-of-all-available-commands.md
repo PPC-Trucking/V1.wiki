@@ -214,7 +214,7 @@ Create a pickup
 #### /resetplayer \<OtherPlayer\> \<Money (0/1)\> \<Score (0/1)\> \<Stats (0/1)\> \<Reason\>
 Reset a player's money, score, stats
 #### /restart \<RestartTime (minutes)\>
-Restarts the server in 2 minutes
+Restarts the server in x minutes (x = given by admin)
 #### /saveloc \<ID\> \<LocationName\>
 Saves your location to a file
 #### /setlevel \<OtherPlayer\> \<AdminLevel\>

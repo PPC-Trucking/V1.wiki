@@ -221,3 +221,5 @@ Saves your location to a file
 Changes a player's admin-level
 #### /vehicle \<VehicleModel\> \<x\> \<y\> \<z\> \<Angle\> \<SpawnDelay\>
 Create a vehicle
+
+## Please note that not some commands like the ones from the [[PPC_Extras include|Using-PPC_Extras]] are not listed here as they are not enabled by default. But you can easily add them to your /cmds list if you want.

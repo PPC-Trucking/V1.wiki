@@ -6,7 +6,7 @@ Displays all online admins
 Call for assistance to repair/refuel your vehicle
 #### /bank
 Register/login/manage your bank account
-### /bonus
+#### /bonus
 Shows the current bonus mission (only for trucker class)
 #### /busmenu
 Displays the menu for controlling your business

@@ -12,7 +12,7 @@ Enhance your gaming experience by enabling all the features from the PPC_Extras 
 
 **New commands:**
 
-This include unlocks 6 additional commands:
+This include unlocks 7 additional commands:
 
 - /delproperty
 - /evict
@@ -20,12 +20,14 @@ This include unlocks 6 additional commands:
 - /porthouse \<HouseID\>
 - /portbus \<BusID\>
 - /properties
+- /givelicense \<OtherPlayer\>
 
 **Notices:**
 
 The first 3 commands don't take any parameters and require admin level 5 to be used.
 The next 2 commands require one parameter to allow you to teleport to the given house or business.
-The last command lists all properties of a player when you're standing next to one of his properties.
+The 5th command lists all properties of a player when you're standing next to one of his properties.
+The last command gives a free trucking license to a player.
 
 ***
 

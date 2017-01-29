@@ -37,6 +37,8 @@ The /evict commands works almost the same, except it doesn't delete the house or
 
 The /propertyid command just displays the HouseID or BusinessID of the property. It doesn't change any data.
 
+**WARNING! USE THESE COMMANDS WITH CARE! ... THE CHANGES CANNOT BE UNDONE!**
+
 ***
 
-**WARNING! USE THOSE COMMANDS WITH CARE! ... THE CHANGES CANNOT BE UNDONE!**
+Source: http://forum.sa-mp.com/showpost.php?p=1593311

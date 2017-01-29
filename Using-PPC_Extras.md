@@ -25,9 +25,12 @@ This include unlocks 7 additional commands:
 **Notices:**
 
 The first 3 commands don't take any parameters and require admin level 5 to be used.
+
 The next 2 commands require one parameter to allow you to teleport to the given house or business.
+
 The 5th command lists all properties of a player when you're standing next to one of his properties.
-The last command gives a free trucking license to a player.
+
+The last command gives a free trucking license to a player (requires admin level of 3).
 
 ***
 

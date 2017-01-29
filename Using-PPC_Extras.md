@@ -6,7 +6,9 @@ Enhance your gaming experience by enabling all the features from the PPC_Extras 
 
 `// #include <PPC_Extras>` _(should be right under "PPC_Toll")_
 
-2\. Save and recompile the gamemode
+2\. Find all the lines that have been commented and uncomment them in order to get PPC_Extras working. (simply open the gamemode file and hit Ctrl-F and search for "to use additional features" and uncomment only the script parts NOT the comments in there!)
+
+3\. Save and recompile the gamemode
 
 ***
 

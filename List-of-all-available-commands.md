@@ -159,6 +159,8 @@ Changes some options for your vehicle
 Deletes a vehicle that has been spawned by an admin
 #### /cleanupcars
 Removes all spawned vehicles from the map
+#### /givelicense \<OtherPlayer\>
+Gives a free trucker license to a player
 #### /fly
 Equips yourself with a jetpack
 #### /healall

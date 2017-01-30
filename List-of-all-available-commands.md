@@ -155,6 +155,8 @@ Set a player's wanted level
 Ban a player for a certain time
 #### /caroption
 Changes some options for your vehicle
+#### /cleanupcar \<VehicleID\>
+Deletes a vehicle that has been spawned by an admin
 #### /cleanupcars
 Removes all spawned vehicles from the map
 #### /fly
@@ -205,8 +207,6 @@ Delete a speedcamera
 Delete a house
 #### /delobject \<ObjectID\>
 Deletes an object
-#### /delvehicle \<VehicleID\>
-Deletes a vehicle
 #### /fixplayer \<OtherPlayer\>
 Fix a player's property (re-add his houses and buinesses)
 #### /object \<ObjectModel\> \<x\> \<y\> \<z\> \<Angle\>

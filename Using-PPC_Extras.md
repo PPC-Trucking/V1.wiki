@@ -20,7 +20,6 @@ This include unlocks 7 additional commands:
 - /porthouse \<HouseID\>
 - /portbus \<BusID\>
 - /properties
-- /givelicense \<OtherPlayer\>
 
 **Notices:**
 
@@ -28,9 +27,7 @@ The first 3 commands don't take any parameters and require admin level 5 to be u
 
 The next 2 commands require one parameter to allow you to teleport to the given house or business.
 
-The 5th command lists all properties of a player when you're standing next to one of his properties.
-
-The last command gives a free trucking license to a player (requires admin level of 3).
+The last command lists all properties of a player when you're standing next to one of his properties.
 
 ***
 

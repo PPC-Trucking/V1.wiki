@@ -23,21 +23,21 @@ This include unlocks 7 additional commands:
 
 **Notices:**
 
-The first 3 commands don't take any parameters and require admin level 5 to be used.
+The first 3 commands do not take any parameters and require admin level 5 to be used. However, you can change the admin level to your liking.
 
-The next 2 commands require one parameter to allow you to teleport to the given house or business.
+The next 2 commands require one parameter each to allow you to teleport to the given house or business.
 
-The last command lists all properties of a player when you're standing next to one of his properties.
+The last command lists all properties of a player. You need to stand next to one of his properties.
 
 ***
 
 **How to use:**
 
-The /delproperty command deletes a house or business at the location where you're standing. Just like the /delhouse and /delbus commands, you need to be near a house or business pickup-icon for this to work. It deletes the house/business even when it's owned. Also the vehicles assigned to the house are deleted. Also the account-file of the owner is manipulated to remove the house/business ID of his account file, even if the owner is offline. So even if the player might login again, he won't have that property (house or business) anymore.
+The /delproperty command deletes a house or business at the location where you are standing. Just like the /delhouse and /delbus commands, you need to be near a house or business pickup-icon for this to work. It deletes the house or business even when it is owned. Also the vehicles assigned to the house will be deleted. The account file of the owner will be manipulated in order to remove the property from his account. This works even if the player is offline.
 
-The /evict commands works almost the same, except it doesn't delete the house or business. It removes ownership of the property and makes it available for sale again. This command also manipulates the owner's account-file to remove the data from it.
+The /evict command works almost same, except it does not delete the house or business. It only removes the ownership of the property and makes it available so other players can buy it.
 
-The /propertyid command just displays the HouseID or BusinessID of the property. It doesn't change any data.
+The /propertyid command shows the ID of the house or business. It does not change any data.
 
 **WARNING! USE THESE COMMANDS WITH CARE! ... THE CHANGES CANNOT BE UNDONE!**
 

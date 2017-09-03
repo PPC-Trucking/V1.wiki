@@ -2,7 +2,7 @@ Enhance your gaming experience by enabling all the features from the PPC_Extras 
 
 **How to install:**
 
-1\. Open your ~/PPC_Trucking.pwn gamemode file and uncomment the following line:
+1\. Open your ~/PPC_Trucking.pwn gamemode file and uncomment the following line by removing the two leading slashes:
 
 `// #include <PPC_Extras>` _(should be right under "PPC_Toll")_
 

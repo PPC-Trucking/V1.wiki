@@ -1,1 +1,1 @@
-**If you have any questions or if you ran into problems, feel free to [open an issue](https://github.com/PPC-Trucking/V1/issues) and to ask your question here. You can also [post](http://forum.sa-mp.com/showthread.php?t=196493) in the SA:MP forum.**
+**If you have any questions or problems with this version of this gamemode, feel free to create a [new issue](https://github.com/PPC-Trucking/V1/issues) and to ask your question here. If you have general problems with this gamemode you can [post](http://forum.sa-mp.com/showthread.php?t=196493) in the SA:MP forum.**

@@ -144,6 +144,8 @@ Warn a player, up to three times
 
 ## Level 2 (Admin Level 2)
 
+#### /announce <Message> <Style (optional)>
+Shows a message on player's screen (GameText)
 #### /eject \<OtherPlayer\>
 Ejects a player from his vehicle
 #### /wanted \<PlayerID\> \<Stars\>
@@ -163,6 +165,8 @@ Removes all spawned vehicles from the map
 Gives a free trucker license to a player
 #### /fly
 Equips yourself with a jetpack
+#### /fuelall
+Fuel all vehicles for free
 #### /healall
 Heals all the players
 #### /ipban \<PlayerToBan\> \<Reason\>

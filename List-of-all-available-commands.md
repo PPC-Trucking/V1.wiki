@@ -144,7 +144,7 @@ Warn a player, up to three times
 
 ## Level 2 (Admin Level 2)
 
-#### /announce <Message> <Style (optional)>
+#### /announce \<Message\> \<Style (optional)\>
 Shows a message on player's screen (GameText)
 #### /eject \<OtherPlayer\>
 Ejects a player from his vehicle

@@ -70,13 +70,13 @@ Choose another class
 Rent a car from a cardealer
 #### /report \<OtherPlayer\> \<Your report\>
 Report a player for breaking the rules
-#### /rescue
+#### /gobase
 Teleports you to a location where your class starts
 #### /rules
 Display the rules and get a small gift (only once)
 #### /say \<message\>
 Say something to players that have same class as you
-#### /spike
+#### /createspike
 Creates a spikestrip (can only be used by cops)
 #### /stats
 Displays statistics about yourself
@@ -113,7 +113,7 @@ Jails another player for a certain time in seconds
 Kick a player
 #### /mute \<OtherPlayer\> \<Reason\>
 Mute a player
-#### /mutes
+#### /muted
 Display muted players
 #### /nos
 Adds nitro to your vehicle
@@ -129,7 +129,7 @@ Teleport yourself to a vehicle
 Show the last 50 reports in a dialog
 #### /repair
 Repairs your vehicle for free
-#### /respawn \<Vehicle-id\>
+#### /respawnvehicle \<Vehicle-id\>
 Forces a vehicle to respawn
 #### /spec \<OtherPlayer\>
 Spectate a player
@@ -148,7 +148,7 @@ Warn a player, up to three times
 Shows a message on player's screen (GameText)
 #### /eject \<OtherPlayer\>
 Ejects a player from his vehicle
-#### /wanted \<PlayerID\> \<Stars\>
+#### /setwanted \<PlayerID\> \<Stars\>
 Set a player's wanted level
 
 ## Level 3 (Admin Level 3)
@@ -157,9 +157,9 @@ Set a player's wanted level
 Ban a player for a certain time
 #### /caroption
 Changes some options for your vehicle
-#### /cleanupcar \<VehicleID\>
+#### /cleanupvehicle \<VehicleID\>
 Deletes a vehicle that has been spawned by an admin
-#### /cleanupcars
+#### /cleanupallvehicles
 Removes all spawned vehicles from the map
 #### /givelicense \<OtherPlayer\>
 Gives a free trucker license to a player
@@ -215,9 +215,9 @@ Delete a house
 Deletes an object
 #### /fixplayer \<OtherPlayer\>
 Fix a player's property (re-add his houses and buinesses)
-#### /object \<ObjectModel\> \<x\> \<y\> \<z\> \<Angle\>
+#### /createobject \<ObjectModel\> \<x\> \<y\> \<z\> \<Angle\>
 Create an object
-#### /pickup \<PickupModel\> \<x\> \<y\> \<z\> \<PickupType\>
+#### /createpickup \<PickupModel\> \<x\> \<y\> \<z\> \<PickupType\>
 Create a pickup
 #### /resetplayer \<OtherPlayer\> \<Money (0/1)\> \<Score (0/1)\> \<Stats (0/1)\> \<Reason\>
 Reset a player's money, score, stats

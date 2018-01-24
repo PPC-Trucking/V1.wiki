@@ -146,8 +146,6 @@ Warn a player, up to three times
 
 #### /announce \<Style (0-6)\> \<Time in Seconds 1-5\> \<Message\>
 Shows a message on player's screen (GameText)
-#### /eject \<OtherPlayer\>
-Ejects a player from his vehicle
 #### /setwanted \<PlayerID\> \<Stars\>
 Set a player's wanted level
 

@@ -38,6 +38,8 @@ Detaches your trailer
 Ejects a player from your vehicle
 #### /enter
 Enter your business or house
+#### /engine
+Toggle engine-status on or off
 #### /flip
 Flips your vehicle back onto it's wheels
 #### /getcar
@@ -99,8 +101,6 @@ Spawns a boat of your choice
 Spawns a car of your choice
 #### /endspec
 Stop spectating a player
-#### /engine \<EngineStatus (0/1)\>
-Toggle engine-status on or off
 #### /freeze \<OtherPlayer\> \<Duration\> \<Reason\>
 Freeze a player for a certain time in seconds
 #### /fuel

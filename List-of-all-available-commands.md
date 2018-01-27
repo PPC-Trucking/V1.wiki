@@ -111,7 +111,7 @@ Teleports another player to your location
 Jails another player for a certain time in seconds
 ### /kick \<Player\> \<Reason\>
 Kick a player
-### /mute \<Player\> \<Reason\>
+### /mute \<Player\> \<Duration (in minutes)\> \<Reason\>
 Mute a player
 ### /muted
 Display muted players

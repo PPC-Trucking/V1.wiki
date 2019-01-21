@@ -129,7 +129,7 @@ Teleport yourself to a vehicle
 Show the last 50 reports in a dialog
 ### /repair
 Repairs your vehicle for free
-### /respawnvehicle \<Vehicle-id\>
+### /respawnvehicle \<Vehicle ID\>
 Forces a vehicle to respawn
 ### /spec \<Player\>
 Spectate a player
@@ -139,19 +139,19 @@ Teleport a player to another player
 Spawns a trailer of your choice
 ### /unmute \<Player\>
 Un-mutes a player
-### /warn \<PlayerToWarn\> \<Reason\>
+### /warn \<Player\> \<Reason\>
 Warn a player, up to three times
 
 ## Level 2 (Admin Level 2)
 
-### /announce \<Style (0-6)\> \<Time in Seconds 1-5\> \<Message\>
+### /announce \<Style (0-6)\> \<Duration (in seconds 1-5)\> \<Message\>
 Shows a message on player's screen (GameText)
 ### /setwanted \<Player\> \<Stars (0-6)\>
 Set a player's wanted level
 
 ## Level 3 (Admin Level 3)
 
-### /ban \<Player\> \<Days\> \<Hours\> \<Reason\>
+### /ban \<Player\> \<Days\> \<Reason\>
 Ban a player for a certain time
 ### /caroption
 Changes some options for your vehicle
@@ -179,7 +179,7 @@ Repair all vehicles for free
 Sets another player's score to the given value
 ### /setcash \<Player\> \<Amount\>
 Sets another player's money to the given value
-### /unban \<PlayerToUnban\>
+### /unban \<Player\>
 Unban a player
 
 ## Level 4 (Admin Level 4)

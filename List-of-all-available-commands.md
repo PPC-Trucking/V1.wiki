@@ -205,16 +205,18 @@ Create s speedcamera at your location
 Create a new house
 ### /createobject \<Object Model ID\> \<x\> \<y\> \<z\> \<Angle\>
 Create an object
+### /delobject \<Object ID\>
+Deletes an object
 ### /createpickup \<Pickup Model ID\> \<x\> \<y\> \<z\> \<Type\>
 Create a pickup
+### /delpickup \<Pickup ID\>
+Delete a pickup
 ### /delbusiness
 Delete a business
 ### /delcamera
 Delete a speedcamera
 ### /delhouse
 Delete a house
-### /delobject \<Object ID\>
-Deletes an object
 ### /fixplayer \<Player\>
 Fix a player's property (re-add his houses and buinesses)
 ### /resetplayer \<Player\> \<Money (0/1)\> \<Score (0/1)\> \<Stats (0/1)\> \<Reason\>

@@ -41,13 +41,15 @@ Ejects a player from your vehicle
 ### /engine
 Toggle engine-status on or off
 ### /enter
-Enter your business or house
+Enter a house or business
+### /exit
+Exit a house or business
 ### /flip
 Flips your vehicle back onto it's wheels
 ### /getcar
 Teleports a house-car to your location
 ### /givecash \<Player\> \<Amount\>
-Give money to another player
+Give money to a player
 ### /gobase
 Teleports you to a location where your class starts
 ### /gobus
@@ -67,9 +69,9 @@ Apply a paintjob to a vehicle you own
 ### /park
 Park your vehicle where it's standing now
 ### /pm \<Player\> \<Message\>
-Send a private message to another player
+Send a private message to a player
 ### /reclass
-Choose another class
+Choose a class
 ### /rentcar
 Rent a car from a cardealer
 ### /report \<Player\> \<Message\>
@@ -106,9 +108,11 @@ Unfreeze a player
 ### /fuel
 Refuels your vehicle for free
 ### /get \<Player\>
-Teleports another player to your location
+Teleports a player to your location
 ### /jail \<Player\> \<Duration (in Seconds)\> \<Reason\>
-Jails another player for a certain time in seconds
+Jails a player for a certain time in seconds
+### /unjail \<Player\>
+Unjail a player
 ### /kick \<Player\> \<Reason\>
 Kick a player
 ### /mute \<Player\> \<Duration (in minutes)\> \<Reason\>
@@ -120,7 +124,7 @@ Adds nitro to your vehicle
 ### /plane
 Spawns a plane of your choice
 ### /port \<Player\>
-Teleport yourself to another player
+Teleport yourself to a player
 ### /portloc \<x\> \<y\> \<z\>
 Teleport yourself to the given coordinates
 ### /portvehicle \<Vehicle ID\>
@@ -134,7 +138,7 @@ Forces a vehicle to respawn
 ### /spec \<Player\>
 Spectate a player
 ### /tele \<Player 1\> \<Player 2\>
-Teleport a player to another player
+Teleport a player to an other player
 ### /trailer
 Spawns a trailer of your choice
 ### /unmute \<Player\>
@@ -176,9 +180,9 @@ Ban a player's entire IP-range
 ### /repairall
 Repair all vehicles for free
 ### /setscore \<Player\> \<Amount\>
-Sets another player's score to the given value
+Sets a player's score to the given value
 ### /setcash \<Player\> \<Amount\>
-Sets another player's money to the given value
+Sets a player's money to the given value
 ### /unban \<Player\>
 Unban a player
 

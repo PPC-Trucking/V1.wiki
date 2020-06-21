@@ -148,7 +148,7 @@ Warn a player, up to three times
 
 ## Level 2 (Admin Level 2)
 
-### /announce \<Style (0-6)\> \<Duration (in seconds 1-5)\> \<Message\>
+### /announce \<Style (3, 4 or 6)\> \<Duration (in seconds 1-5)\> \<Text\>
 Shows a message on player's screen (GameText)
 ### /setwanted \<Player\> \<Stars (0-6)\>
 Set a player's wanted level
